@@ -1,0 +1,79 @@
+[
+    {
+        "isbn": "9782075115322",
+        "titre": "Si on parlait de la mort",
+        "auteur": "Catherine Dolto-Tolitch, Colline Faure-Poirée",
+        "editeur": "Gallimard Jeunesse Giboulées",
+        "date_publication": "2019-02-07",
+        "pages": 32,
+        "categories": [],
+        "description": "Quand on comprend mieux on grandit mieux ! Mine de rien, quand quelqu'un qu'on aime meurt, ça rassure de savoir que la vie continue et qu'on a le droit d'être heureux.",
+        "image_couverture": ""
+    },
+    {
+        "isbn": "9782408014612",
+        "titre": "Les Châteaux forts",
+        "auteur": "Natacha Scheidhauer-Fradin",
+        "editeur": "Éditeur inconnu",
+        "date_publication": "2023",
+        "pages": 0,
+        "categories": [],
+        "description": "Pas de description disponible.",
+        "image_couverture": ""
+    },
+    {
+        "isbn": "9782371040717",
+        "titre": "Préhistoire",
+        "auteur": "Patricia Crété",
+        "editeur": "Éditeur inconnu",
+        "date_publication": "2015-06-20",
+        "pages": 34,
+        "categories": [],
+        "description": "Une synthèse sur la préhistoire pour les enfants, évoquant l'apparition de l'humanité, les premiers documents écrits ou encore la période paléolithique. Avec une galerie de portraits et des jeux pour apprendre en s'amusant.",
+        "image_couverture": ""
+    },
+    {
+        "isbn": "9782075115414",
+        "titre": "Harcelés harceleurs",
+        "auteur": "Catherine Dolto, Colline Faure-Poirée",
+        "editeur": "Gallimard Jeunesse Giboulées",
+        "date_publication": "2019-02-07",
+        "pages": 28,
+        "categories": [],
+        "description": "Quand on comprend mieux on grandit mieux ! Mine de rien, les histoires de harcèlement sont graves, on a besoin de l'aide des grandes personnes pour se réparer.",
+        "image_couverture": ""
+    },
+    {
+        "isbn": "9782075115353",
+        "titre": "Respecte mon corps",
+        "auteur": "Catherine Dolto-Tolitch, Colline Faure-Poirée",
+        "editeur": "Gallimard Jeunesse Giboulées",
+        "date_publication": "2019-02-07",
+        "pages": 24,
+        "categories": [],
+        "description": "Quand on comprend mieux on grandit mieux ! Mine de rien, quand on se sent respecté, les vrais câlins, ça fait partie des bonheurs de la vie.",
+        "image_couverture": ""
+    },
+    {
+        "isbn": "9782075152242",
+        "titre": "Les mots et les images qui font peur",
+        "auteur": "Catherine Dolto, Colline Faure-Poirée",
+        "editeur": "Gallimard Jeunesse Giboulées",
+        "date_publication": "2021-05-13",
+        "pages": 28,
+        "categories": [],
+        "description": "Pas de description disponible.",
+        "image_couverture": ""
+    },
+    {
+        "isbn": "9782408055271",
+        "titre": "Shéhérazade et le sultan",
+        "auteur": "Astrid Dumontet",
+        "editeur": "Éditeur inconnu",
+        "date_publication": "2025-07-02",
+        "pages": 0,
+        "categories": [],
+        "description": "Pas de description disponible.",
+        "image_couverture": ""
+    }
+]
